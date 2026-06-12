@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker run --rm -p 8000:8000 --name travel-budget-agent-container travel-budget-agent)",
+      "Bash(curl -s http://127.0.0.1:8000/health 2>&1 || true)",
+      "Bash(docker build -t travel-budget-agent /Users/chris/Documents/Projects/chrisAI/Agency 2>&1 || true)",
+      "Bash(python3 - <<'PY'\nfrom travel_agent.engine import create_trip_plan\nfrom travel_agent.models import TripRequest, Preferenc…)",
+      "Bash(python3 -c \"from travel_agent.engine import create_trip_plan; from travel_agent.models import TripRequest, Preferences; …)",
+      "Bash(docker run --rm travel-budget-agent python -c \"from travel_agent.engine import create_trip_plan; from travel_agent.model…)",
+      "Bash(docker build -t travel-budget-agent /Users/chris/Documents/Projects/chrisAI/Agency 2>&1 || true)",
+      "Bash(docker build -t travel-budget-agent /Users/chris/Documents/Projects/chrisAI/Agency 2>&1 || true)",
+      "Bash(docker run --rm travel-budget-agent python -c \"from travel_agent.models import Preferences; p=Preferences(location_type=…)",
+      "Bash(docker build -t travel-budget-agent /Users/chris/Documents/Projects/chrisAI/Agency 2>&1 || true)"
+    ]
+  }
+}

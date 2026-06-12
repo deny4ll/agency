@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "travel-budget-agent"
+version = "0.1.0"
+description = "MVP de agente de viajes optimizado por presupuesto"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.111.0",
+  "uvicorn[standard]>=0.30.0",
+  "aiofiles>=23.0.0"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["travel_agent*"]
